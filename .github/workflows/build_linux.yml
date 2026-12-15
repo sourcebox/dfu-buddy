@@ -15,7 +15,9 @@ jobs:
       PROJECT_NAME: ${{ github.event.repository.name }}
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
+
+    - uses: cargo-bins/cargo-binstall@main
 
     - name: Install Requirements
       run: |
@@ -31,7 +33,7 @@ jobs:
         plugins: appimage gtk
 
     - name: Install cargo-deb
-      run: cargo install cargo-deb
+      run: cargo binstall cargo-deb
 
     - name: Build AppImage
       run: ./build-linux-appimage.sh

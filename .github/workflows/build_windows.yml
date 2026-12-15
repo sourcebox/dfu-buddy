@@ -15,7 +15,7 @@ jobs:
       PROJECT_NAME: ${{ github.event.repository.name }}
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
 
     - name: Build
       run: cargo build --release
