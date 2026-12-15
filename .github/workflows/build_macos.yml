@@ -15,10 +15,12 @@ jobs:
       PROJECT_NAME: ${{ github.event.repository.name }}
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
+
+    - uses: cargo-bins/cargo-binstall@main
 
     - name: Install cargo-bundle
-      run: cargo install cargo-bundle
+      run: cargo binstall cargo-bundle
 
     - name: Build DMG
       run: ./build-mac-bundle.sh
