@@ -39,6 +39,8 @@ fn main() {
             .with_max_inner_size(WINDOW_SIZE)
             .with_resizable(false)
             .with_drag_and_drop(true),
+        #[cfg(feature = "glow")]
+        renderer: eframe::Renderer::Glow,
         ..eframe::NativeOptions::default()
     };
     eframe::run_native(
