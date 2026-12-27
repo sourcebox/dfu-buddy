@@ -1,5 +1,7 @@
 # DFU Buddy
 
+[![AI:0 ZERO](https://img.shields.io/badge/AI-ZERO-grey?style=flat&logoSize=auto&labelColor=13171f)](https://0rwx.com)
+
 ## About
 
 DFU Buddy is a cross-platform GUI utility for performing firmware upgrades on embedded devices via USB.
